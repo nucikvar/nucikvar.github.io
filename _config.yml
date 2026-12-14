@@ -1,0 +1,19 @@
+# Bloga iestatījumi. Maini nosaukumu un aprakstu šeit.
+title: "Manas domas"
+description: "Personīgs blogs latviešu valodā."
+author: "Autors"
+lang: lv
+timezone: Europe/Riga
+theme: null
+
+permalink: /:year/:month/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - HOW-TO-POST.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock

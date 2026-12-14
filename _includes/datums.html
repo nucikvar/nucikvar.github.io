@@ -1,0 +1,3 @@
+{%- assign menesi = "janvārī,februārī,martā,aprīlī,maijā,jūnijā,jūlijā,augustā,septembrī,oktobrī,novembrī,decembrī" | split: "," -%}
+{%- assign m = include.date | date: "%-m" | minus: 1 -%}
+{{ include.date | date: "%Y. gada %-d." }} {{ menesi[m] }}

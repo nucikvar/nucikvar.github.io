@@ -1,0 +1,21 @@
+:root { --text:#222; --muted:#777; --accent:#9e3039; --bg:#fdfcfa; }
+@media (prefers-color-scheme: dark) { :root { --text:#e6e4e0; --muted:#999; --accent:#e0808a; --bg:#1a1a1a; } }
+* { box-sizing: border-box; }
+body { margin:0 auto; max-width:40rem; padding:2rem 1.25rem; background:var(--bg); color:var(--text);
+  font-family: Georgia, "Times New Roman", serif; font-size:1.15rem; line-height:1.7; }
+a { color:var(--accent); }
+header.site { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:3rem; }
+.site-title { font-weight:bold; font-size:1.3rem; color:var(--text); text-decoration:none; }
+nav a { color:var(--muted); text-decoration:none; font-size:1rem; }
+h1 { line-height:1.25; margin-bottom:.25rem; }
+h2 { margin-top:2.5rem; }
+.meta { color:var(--muted); font-size:.95rem; }
+.intro { color:var(--muted); }
+.posts { list-style:none; padding:0; }
+.posts li { margin:1.25rem 0; }
+.posts .meta { display:block; }
+.posts a { font-size:1.2rem; text-decoration:none; }
+blockquote { margin:1.5rem 0; padding-left:1rem; border-left:3px solid var(--accent); color:var(--muted); }
+img { max-width:100%; }
+.back { margin-top:3rem; }
+footer.site { margin-top:4rem; color:var(--muted); font-size:.9rem; }

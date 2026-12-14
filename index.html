@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<p class="intro">{{ site.description }}</p>
+<ul class="posts">
+  {% for post in site.posts %}
+  <li>
+    <span class="meta">{% include datums.html date=post.date %}</span>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  </li>
+  {% endfor %}
+</ul>
