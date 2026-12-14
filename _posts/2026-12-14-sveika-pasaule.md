@@ -1,5 +1,5 @@
 ---
-title: "Sveika, pasaule!"
+title: "NU CIK VAR?"
 ---
 Šis ir mana jaunā bloga pirmais ieraksts. Šeit es rakstīšu par savām domām.
 
